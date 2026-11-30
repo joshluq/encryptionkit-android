@@ -17,7 +17,7 @@ configure<LibraryExtension> {
 }
 
 dependencies {
-    implementation("es.joshluq.kit:foundationkit:2.0.0")
+    implementation("es.joshluq.kit:foundationkit:2.1.0")
     implementation(libs.tink.android)
     implementation(libs.androidx.datastore.preferences)
     // Optional provider dependencies (not bundled into SDK AAR)
